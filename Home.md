@@ -1,8 +1,6 @@
 From an email I've sent to someone interested in collaboration:
 A quick run-down of where things are at!
 
-Hi Luke,
-
 Sorry for the late reply!
 Thanks for your interest!
 I tried to post to as many places as possible to make sure anyone looking for something for FASTbuild/Cmake would be able to look me up. 
